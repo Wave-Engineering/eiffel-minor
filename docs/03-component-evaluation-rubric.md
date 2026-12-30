@@ -1,7 +1,8 @@
 # Eiffel Minor — Component Evaluation Rubric (CER)
 
-**Revision:** 0.1  
-**Status:** Draft for review; weights and scoring rules are proposed, not yet baselined.  
+**Revision:** 1.0  
+**Status:** Approved baseline for P1 candidate evaluation (2026-12-29).  
+**Change history:** 0.1 — initial draft; 1.0 — approved without substantive changes to gates, criteria, weights, anchors or scoring rules.  
 **Scope:** Printable Lab Rax frame sections, joins, equipment mounts and supporting components.  
 **Parent:** [P1 Functional Requirements](01-functional-requirements.md), particularly FR-SEL-001–004.  
 **Companion:** [Component Evaluation Record template](../evaluations/record-template.md).
