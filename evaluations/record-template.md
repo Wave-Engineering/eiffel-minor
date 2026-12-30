@@ -1,5 +1,8 @@
 # Component Evaluation Record — template
 
+**Template revision:** 1.0  
+**Default rubric:** [CER v1.0 baseline](https://github.com/Wave-Engineering/eiffel-minor/blob/d19b630eecb41c12d9163d299329fa2eada8f90d/docs/03-component-evaluation-rubric.md). Record the actual rubric revision used in each snapshot; do not silently migrate historical evaluations.
+
 Copy to evaluations/frames/ or evaluations/mounts/ (or another role directory). One record per candidate/configuration; retain dated snapshots. See [CER](../docs/03-component-evaluation-rubric.md) (from copied subdirectories, use the appropriate relative path).
 
 ## Candidate identity
@@ -24,7 +27,8 @@ Copy to evaluations/frames/ or evaluations/mounts/ (or another role directory). 
 |---|---|
 | Date / evaluator | TBD |
 | Stage (research, inspection/slice, physical exercise) | TBD |
-| Candidate configuration revision / CER revision | TBD |
+| Candidate configuration revision | TBD |
+| CER revision | 1.0 (verify against rubric used) |
 | Requirements / comparison assumptions | TBD |
 | Applicability profile / weights and rationale | CER default; TBD |
 | Prior snapshot or superseded configuration | TBD |
