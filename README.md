@@ -8,7 +8,7 @@ Eiffel Minor is an iterative engineering project for a modular 3D-printed Lab Ra
 
 - [Functional requirements](docs/01-functional-requirements.md)
 - [Interface / connection matrix](docs/02-interface-connection-matrix.md)
-- [Component evaluation rubric](docs/03-component-evaluation-rubric.md) (draft v0.1)
+- [Component evaluation rubric](docs/03-component-evaluation-rubric.md) (approved baseline v1.0)
 - [Component evaluation record template](evaluations/record-template.md)
 - [Candidate evaluations](evaluations/)
 - [Diagrams](diagrams/)
